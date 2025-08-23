@@ -8,7 +8,7 @@ export default function Home() {
         <div className="flex flex-col gap-6 items-center sm:items-start">
           <Image
             className="dark:invert"
-            src="/next.svg"
+            src="next.svg"
             alt="Next.js logo"
             width={180}
             height={38}
