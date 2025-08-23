@@ -8,9 +8,10 @@ export type FooterProps = {
 };
 
 const defaultLinks: FooterLink[] = [
-  { label: "About", href: "/about" },
-  { label: "Projects", href: "/projects" },
-  { label: "Contact", href: "/contact" },
+  { label: "LinkedIn", href: "https://linkedin.com/in/redjackfred" },
+  { label: "GitHub", href: "https://github.com/redjackfred" },
+  { label: "Twitter", href: "https://x.com/peiwen1229" },
+  { label: "Email", href: "mailto:redjackfred@gmail.com" },
 ];
 
 export default function Footer({
