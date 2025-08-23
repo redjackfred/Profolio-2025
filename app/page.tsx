@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Card from "../components/ui/Card";
 
 export default function Home() {
@@ -6,13 +5,12 @@ export default function Home() {
     <div className="font-sans min-h-screen">
       <section className="mx-auto max-w-6xl p-8 sm:p-12">
         <div className="flex flex-col gap-6 items-center sm:items-start">
-          <Image
+          <img
             className="dark:invert"
             src="next.svg"
             alt="Next.js logo"
             width={180}
             height={38}
-            priority
           />
           <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
             <li className="mb-2 tracking-[-.01em]">
